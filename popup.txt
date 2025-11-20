@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body { 
+            width: 300px; 
+            padding: 20px; 
+            font-family: Arial; 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        button { 
+            width: 100%; 
+            padding: 12px; 
+            background: white; 
+            color: #667eea; 
+            border: none; 
+            border-radius: 5px; 
+            cursor: pointer; 
+            font-size: 16px; 
+            font-weight: bold;
+            margin-top: 10px;
+        }
+        button:hover { 
+            opacity: 0.9; 
+        }
+        .status { 
+            margin-top: 15px; 
+            padding: 10px; 
+            background: rgba(255,255,255,0.2); 
+            border-radius: 5px; 
+            word-break: break-all;
+            text-align: center;
+        }
+        h2 {
+            margin: 0 0 15px 0;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h2>🔷 Youmio Minter</h2>
+    <div class="status" id="status">Click button below to connect</div>
+    <button id="connect">Connect Wallet</button>
+    <button id="testConnection" style="background: #ffa500;">Test Connection</button>
+    <script src="popup.js"></script>
+</body>
+</html>
